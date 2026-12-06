@@ -1,0 +1,23 @@
+{
+  "name": "react-security",
+  "displayName": "React Security",
+  "version": "0.1.0",
+  "description": "Security review for React, Next.js and Vite front ends: XSS sinks, unsafe URLs, token storage, secrets in the bundle, SSR state injection, Server Actions, postMessage, open redirects and vulnerable dependencies. A headless sink scan plus a review checklist and a read-only reviewer subagent.",
+  "author": {
+    "name": "parmarg",
+    "url": "https://github.com/parmarg"
+  },
+  "homepage": "https://github.com/parmarg/claude-react-security",
+  "repository": "https://github.com/parmarg/claude-react-security",
+  "keywords": [
+    "security",
+    "react",
+    "nextjs",
+    "vite",
+    "xss",
+    "owasp",
+    "frontend",
+    "code-review"
+  ],
+  "license": "MIT"
+}
